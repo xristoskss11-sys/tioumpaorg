@@ -805,3 +805,6 @@
 
 Ατάκα262: γλυκίζει +ρήμα
 Περιγραφή: Κάτι έχει ελαφρώς γλυκιά γεύση ή τείνει προς τη γλυκάδα, χωρίς απαραίτητα να είναι πολύ γλυκό. Είναι το ρήμα γλυκίζω στο τρίτο ενικό πρόσωπο.
+
+Ατάκα263: Τσιγαριά εσένα έχω στην καρδιά +τραγούδι
+Περιγραφή: Προέρχεται από το τραγούδι "Λυγαριά" <iframe width="560" height="315" src="https://www.youtube.com/embed/GOgyz_0vSw8?si=THzCVSshMa4s9COb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
